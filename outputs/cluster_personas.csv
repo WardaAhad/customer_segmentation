@@ -1,0 +1,5 @@
+Cluster,Orders,Avg_TotalPrice,Avg_Quantity,Avg_ItemsInCart,Coupon_Usage_Rate,Top_Product,Top_PaymentMethod,Top_ReferralSource,Cancelled_or_Returned_Rate
+0,353,333.46,1.67,4.15,0.76,Tablet,Debit Card,Email,0.44
+1,278,2284.91,4.27,7.02,0.74,Printer,Credit Card,Google,0.42
+2,308,798.69,3.97,7.3,0.68,Chair,Cash,Google,0.38
+3,261,1018.57,2.05,3.51,0.78,Tablet,Online,Instagram,0.41
